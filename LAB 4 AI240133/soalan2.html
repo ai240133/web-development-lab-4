@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 4a - Soalan 2</title>
+</head>
+<body>
+
+<h2>Soalan 2: Check Number</h2>
+
+<p>Masukkan nombor:</p>
+
+<input type="text" id="userInput" placeholder="Enter a number">
+<button onclick="checkInput()">Check</button>
+
+<script>
+    function checkInput() {
+        var userInput = document.getElementById("userInput").value;
+        var number = Number(userInput);
+        
+        if (userInput === "") {
+            alert("Please insert a number!");
+        } else if (isNaN(number)) {
+            alert("Please insert a number!");
+        } else if (number < 10) {
+            alert("The number is lower than 10");
+        } else if (number > 10) {
+            alert("The number is higher than 10");
+        } else {
+            alert("The number is exactly 10!");
+        }
+    }
+</script>
+
+</body>
+</html>
